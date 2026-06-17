@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO META TAGS ===== -->
+  <title>Samriddhi Tiwari | Software Engineer Intern &amp; AI/ML Undergraduate</title>
+  <meta name="description" content="Portfolio of Samriddhi Tiwari, an AI & ML undergraduate (CSE, Parul University) who builds responsive web interfaces and solves DSA problems. Open to Software Engineering / SDE internships." />
+  <meta name="keywords" content="Samriddhi Tiwari, Software Engineer Intern, SDE Intern, AI ML Undergraduate, Frontend Developer, DSA, Portfolio" />
+  <meta name="author" content="Samriddhi Tiwari" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph tags so the link looks good when shared -->
+  <meta property="og:title" content="Samriddhi Tiwari | Software Engineer Intern" />
+  <meta property="og:description" content="AI & ML undergraduate who builds responsive web interfaces and solves algorithmic problems." />
+  <meta property="og:type" content="website" />
+
+  <!-- ===== FONTS ===== -->
+  <!-- Space Grotesk: headings, JetBrains Mono: code-style labels, Inter: body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- ===== STYLES ===== -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Simple favicon made of text so the project has no missing-image errors -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230A0E17%22/><text x=%2250%22 y=%2266%22 font-size=%2255%22 text-anchor=%22middle%22 fill=%22%2336D1DC%22 font-family=%22monospace%22>S</text></svg>" />
+</head>
+<body>
+
+  <!-- ===================================================
+       PRELOADER — shown briefly while the page first loads
+  ==================================================== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-mark">
+      <span class="preloader-bracket">&lt;</span>
+      <span class="preloader-name">ST</span>
+      <span class="preloader-bracket">/&gt;</span>
+    </div>
+  </div>
+
+  <!-- Thin gradient bar at the very top that fills as the user scrolls -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===================================================
+       NAVIGATION
+  ==================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Back to top">
+       <span class="nav-logo-user">samriddhi</span>
+<span class="nav-logo-dim">@portfolio</span>
+<span class="nav-logo-prompt">:~$</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link" data-section="home">./home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">./about</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">./education</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">./skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">./projects</a></li>
+          <li><a href="#achievements" class="nav-link" data-section="achievements">./achievements</a></li>
+          <li><a href="#certifications" class="nav-link" data-section="certifications">./certs</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">./contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger button only visible on mobile/tablet -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===================================================
+         HERO SECTION
+    ==================================================== -->
+    <section id="home" class="hero">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-text">
+         <p class="eyebrow">
+// software engineering intern
+</p>
+
+          <h1 class="hero-name">
+            Hi, I'm <span class="gradient-text">Samriddhi Tiwari</span>
+          </h1>
+
+          <p class="hero-role">
+            I'm a <span id="typedRole" class="typed-role"></span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+         <p class="hero-intro">
+AI & ML undergraduate at Parul University with a 9.22 CGPA.
+Passionate about Software Engineering, Data Structures & Algorithms,
+and building modern web applications.
+Currently seeking Software Engineering / SDE internship opportunities.
+</p>
+
+          <div class="hero-stats" aria-label="Quick facts">
+            <div class="hero-stat">
+              <span class="hero-stat-num">9.22</span>
+              <span class="hero-stat-label">CGPA / 10</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">200+</span>
+              <span class="hero-stat-label">Problems Solved</span>
+            </div>
+           <div class="hero-stat">
+    <span class="hero-stat-num">4+</span>
+    <span class="hero-stat-label">Certifications</span>
+</div>
+          </div>
+
+          <div class="hero-actions">
+            <!-- This downloads the actual resume PDF placed in /assets -->
+            <a href="assets/Samriddhi_Tiwari_Resume.pdf" download class="btn btn-primary">Download Resume</a>
+            <!-- TODO: replace with your real GitHub profile URL -->
+            <a href="https://github.com/samriddhi-1208" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+  GitHub
+</a>
+
+<a href="https://www.linkedin.com/in/samriddhi-tiwari-077a62303/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+  LinkedIn
+</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Signature visual: an animated node-graph, a nod to the graph
+             algorithms she lists under her DSA strengths -->
+        <div class="hero-visual" aria-hidden="true">
+          <canvas id="graphCanvas" class="graph-canvas"></canvas>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===================================================
+         ABOUT
+    ==================================================== -->
+    <section id="about" class="section about">
+      <div class="container">
+        <p class="section-eyebrow reveal">// about</p>
+        <h2 class="section-title reveal">Who I Am</h2>
+
+        <div class="about-grid">
+          <div class="about-card glass reveal">
+            <p>
+              I'm a Computer Science Engineering undergraduate specializing in AI &amp; ML at
+              Parul University, currently maintaining a 9.22/10 CGPA. I enjoy turning designs
+              into responsive, pixel-accurate interfaces and sharpening my problem-solving
+              skills through algorithmic challenges on LeetCode, Codeforces, and HackerRank.
+            </p>
+            <p>
+              My coursework spans Data Structures &amp; Algorithms, Object-Oriented
+              Programming, Database Management Systems, Operating Systems, and Computer
+              Networks — the fundamentals I rely on to write efficient, maintainable code.
+            </p>
+            <p>
+              I'm looking for a Software Engineering / SDE internship where I can contribute
+              to real products, learn from experienced engineers, and keep deepening my grasp
+              of computer science fundamentals.
+            </p>
+          </div>
+
+          <div class="about-focus reveal">
+            <h3>What I'm focused on</h3>
+            <ul class="focus-list">
+              <li><span class="focus-dot"></span>Writing clean, responsive front-end code</li>
+              <li><span class="focus-dot"></span>Strengthening DSA fundamentals daily</li>
+              <li><span class="focus-dot"></span>Understanding backend &amp; database design</li>
+              <li><span class="focus-dot"></span>Landing a Software Engineering internship</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         EDUCATION — timeline
+    ==================================================== -->
+    <section id="education" class="section education">
+      <div class="container">
+        <p class="section-eyebrow reveal">// education</p>
+        <h2 class="section-title reveal">Academic Timeline</h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-date">Jul 2024 – May 2028</span>
+              <h3>B.Tech, Computer Science Engineering (AI &amp; ML)</h3>
+              <p class="timeline-org">Parul University</p>
+              <span class="badge badge-accent">CGPA: 9.22 / 10</span>
+              <div class="tag-row">
+                <span class="tag">Data Structures &amp; Algorithms</span>
+                <span class="tag">OOP</span>
+                <span class="tag">DBMS</span>
+                <span class="tag">Operating Systems</span>
+                <span class="tag">Computer Networks</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-date">2024</span>
+              <h3>12th Standard</h3>
+              <p class="timeline-org">Amity School</p>
+              <span class="badge">88.8%</span>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-date">2022</span>
+              <h3>10th Standard</h3>
+              <p class="timeline-org">Amity School</p>
+              <span class="badge">86.83%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         TECHNICAL SKILLS
+    ==================================================== -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <p class="section-eyebrow reveal">// skills</p>
+        <h2 class="section-title reveal">Technical Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card glass reveal">
+            <h3 class="skill-cat">// languages</h3>
+            <div class="tag-row">
+              <span class="tag tag-skill">Java</span>
+              <span class="tag tag-skill">Python</span>
+              <span class="tag tag-skill">C</span>
+              <span class="tag tag-skill">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass reveal">
+            <h3 class="skill-cat">// frontend</h3>
+            <div class="tag-row">
+              <span class="tag tag-skill">HTML</span>
+              <span class="tag tag-skill">CSS</span>
+              <span class="tag tag-skill">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass reveal">
+            <h3 class="skill-cat">// core_cs</h3>
+            <div class="tag-row">
+              <span class="tag tag-skill">Data Structures</span>
+              <span class="tag tag-skill">Algorithms</span>
+              <span class="tag tag-skill">OOP</span>
+              <span class="tag tag-skill">DBMS</span>
+              <span class="tag tag-skill">Operating Systems</span>
+              <span class="tag tag-skill">Computer Networks</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass reveal">
+            <h3 class="skill-cat">// tools</h3>
+            <div class="tag-row">
+              <span class="tag tag-skill">GitHub</span>
+              <span class="tag tag-skill">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         PROJECTS
+    ==================================================== -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <p class="section-eyebrow reveal">// projects</p>
+        <h2 class="section-title reveal">Things I've Built</h2>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card glass reveal">
+            <div class="project-image proj-img-1" role="img" aria-label="Netflix Clone project preview">
+              <span class="project-image-letter">N</span>
+            </div>
+            <div class="project-body">
+              <h3>Netflix Clone</h3>
+              <p>
+                A responsive, OTT-style streaming interface that replicates a modern Netflix
+                layout, with banners, navigation menus, and content rows built using
+                mobile-first, modern CSS techniques.
+              </p>
+              <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Responsive Design</span>
+              </div>
+            <div class="project-links">
+    <a href="https://samriddhi-1208.github.io/Netflix-clone/"
+       class="project-link"
+       target="_blank">
+       Live Demo →
+    </a>
+
+    <a href="https://github.com/samriddhi-1208/Netflix-clone"
+       class="project-link"
+       target="_blank">
+       View Code →
+    </a>
+</div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass reveal">
+            <div class="project-image proj-img-2" role="img" aria-label="Instagram Clone project preview">
+              <span class="project-image-letter">I</span>
+            </div>
+            <div class="project-body">
+              <h3>Instagram Clone</h3>
+              <p>
+                A responsive, Instagram-inspired feed interface built with Flexbox for layout
+                and vanilla JavaScript for interactivity, tested across desktop, tablet, and
+                mobile breakpoints.
+              </p>
+              <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Flexbox</span>
+              </div>
+<div class="project-links">
+    <a href="https://samriddhi-1208.github.io/Instagram/"
+       class="project-link"
+       target="_blank">
+       Live Demo →
+    </a>
+
+    <a href="https://github.com/samriddhi-1208/Instagram"
+       class="project-link"
+       target="_blank">
+       View Code →
+    </a>
+</div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass reveal">
+            <div class="project-image proj-img-3" role="img" aria-label="Yucca Packaging Clone project preview">
+              <span class="project-image-letter">Y</span>
+            </div>
+            <div class="project-body">
+              <h3>Yucca Packaging Clone</h3>
+              <p>
+                A recreation of a commercial packaging-brand marketing site, featuring
+                glassmorphism effects, animated marquee sections, and interactive hover
+                components in a fully responsive layout.
+              </p>
+              <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Glassmorphism</span>
+              </div>
+<div class="project-links">
+    <a href="https://samriddhi-1208.github.io/Yucca_clone/"
+       class="project-link"
+       target="_blank">
+       Live Demo →
+    </a>
+
+    <a href="https://github.com/samriddhi-1208/Yucca_clone"
+       class="project-link"
+       target="_blank">
+       View Code →
+    </a>
+</div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         ACHIEVEMENTS — animated counters
+    ==================================================== -->
+    <section id="achievements" class="section achievements">
+      <div class="container">
+        <p class="section-eyebrow reveal">// achievements</p>
+        <h2 class="section-title reveal">Numbers That Matter</h2>
+
+        <div class="counters-grid">
+          <div class="counter-card glass reveal">
+            <span class="counter-num" data-target="200" data-suffix="+">0</span>
+            <span class="counter-label">Problems Solved</span>
+          </div>
+          <div class="counter-card glass reveal">
+            <span class="counter-num" data-target="9.22" data-decimals="2">0</span>
+            <span class="counter-label">CGPA out of 10</span>
+          </div>
+          <div class="counter-card glass reveal">
+            <span class="counter-num" data-target="3">0</span>
+            <span class="counter-label">Coding Platforms</span>
+          </div>
+          <div class="counter-card glass reveal">
+            <span class="counter-num" data-target="4">0</span>
+            <span class="counter-label">Certifications Earned</span>
+          </div>
+        </div>
+
+        <div class="achievement-detail glass reveal">
+          <h3>Problem-Solving Strengths</h3>
+          <div class="tag-row">
+            <span class="tag">Arrays</span>
+            <span class="tag">Strings</span>
+            <span class="tag">Hashing</span>
+            <span class="tag">Recursion</span>
+            <span class="tag">Two-Pointer</span>
+            <span class="tag">Dynamic Programming</span>
+            <span class="tag">Graphs</span>
+          </div>
+          <p class="achievement-note">200+ algorithmic problems solved across LeetCode, Codeforces, and HackerRank.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         CERTIFICATIONS
+    ==================================================== -->
+    <section id="certifications" class="section certifications">
+      <div class="container">
+        <p class="section-eyebrow reveal">// certifications</p>
+        <h2 class="section-title reveal">Certifications</h2>
+
+        <div class="cert-grid">
+          <div class="cert-card glass reveal">
+            <div class="cert-badge">AWS</div>
+            <h3>AWS Academy Graduate</h3>
+            <p class="cert-issuer">Data Engineering · 40 Hours</p>
+            <!-- TODO: replace # with your certificate link -->
+           <a href="https://drive.google.com/file/d/1wNx4ei0QvNd-lnVRkpGDPe_Hfg-HkYIP/view?usp=drive_link"
+   class="cert-link"
+   target="_blank">
+   View Certificate →
+</a>
+          </div>
+
+          <div class="cert-card glass reveal">
+            <div class="cert-badge">IBM</div>
+            <h3>IBM Certification</h3>
+            <p class="cert-issuer">Python Programming</p>
+            <a href="https://drive.google.com/file/d/1hlpbnWNFwHYCwaymMmgwB6XVQcvVnaph/view?usp=drive_link"
+   class="cert-link"
+   target="_blank">
+   View Certificate →
+</a>
+          </div>
+
+          <div class="cert-card glass reveal">
+            <div class="cert-badge">P</div>
+            <h3>Pearson Certification</h3>
+            <p class="cert-issuer">HTML &amp; CSS</p>
+           <a href="https://drive.google.com/file/d/1q9DoRflhxsUL5QwPO6lLc6tS4VVg5QJM/view?usp=drive_link"
+   class="cert-link"
+   target="_blank">
+   View Certificate →
+</a>
+          </div>
+
+          <div class="cert-card glass reveal">
+            <div class="cert-badge">P</div>
+            <h3>Pearson Certification</h3>
+            <p class="cert-issuer">JavaScript</p>
+           <a href="https://drive.google.com/file/d/1tj2_2_LZBw4Vu-aXjhR7qAjjp9D3vyl2/view?usp=drive_link"
+   class="cert-link"
+   target="_blank">
+   View Certificate →
+</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         CONTACT
+    ==================================================== -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <p class="section-eyebrow reveal">// contact</p>
+        <h2 class="section-title reveal">Let's Connect</h2>
+
+        <div class="contact-grid">
+          <div class="contact-info glass reveal">
+            <p>
+              I'm actively looking for Software Engineering / SDE internship opportunities.
+              Feel free to reach out — I usually reply within a day.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">✉</span>
+                <a href="mailto:tiwari.samriddhi12@gmail.com">tiwari.samriddhi12@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">☏</span>
+                <a href="tel:+919173737949">+91 91737 37949</a>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">in</span>
+                <!-- TODO: replace with your real LinkedIn profile URL -->
+                <a href="https://www.linkedin.com/in/samriddhi-tiwari-077a62303/"
+   target="_blank">
+   LinkedIn Profile
+</a>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">⌥</span>
+                <!-- TODO: replace with your real GitHub profile URL -->
+               <a href="https://github.com/samriddhi-1208"
+   target="_blank">
+   GitHub Profile
+</a>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">{ }</span>
+                <!-- TODO: replace with your real LeetCode profile URL -->
+             <a href="https://leetcode.com/u/samriddhi1208/"
+   target="_blank">
+   LeetCode Profile
+</a>
+              </li>
+              <li>
+  <span class="contact-icon">HR</span>
+  <a href="https://www.hackerrank.com/profile/tiwari_samriddh1"
+     target="_blank">
+     HackerRank Profile
+  </a>
+</li>
+<li>
+    <span class="contact-icon">GFG</span>
+    <a href="https://www.geeksforgeeks.org/profile/tiwarisamxat0?tab=activity"
+       target="_blank">
+       GeeksforGeeks Profile
+    </a>
+</li>
+            </ul>
+          </div>
+
+          <!-- This form is front-end only. To actually receive messages, connect
+               it to a service such as Formspree, EmailJS, or your own backend. -->
+          <form class="contact-form glass reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================
+       FOOTER
+  ==================================================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footerYear"></span> Samriddhi Tiwari. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-socials">
+        <a href="mailto:tiwari.samriddhi12@gmail.com" aria-label="Email Samriddhi">✉</a>
+        <a href="https://github.com/samriddhi-1208"
+   target="_blank">⌥</a>
+
+<a href="https://www.linkedin.com/in/samriddhi-tiwari-077a62303/"
+   target="_blank">in</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button, appears after scrolling down -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
